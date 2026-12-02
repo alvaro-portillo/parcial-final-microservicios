@@ -1,13 +1,13 @@
-package co.edu.ufps.medicos;
+package co.edu.ufps.citas;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MedicosApplication {
+public class CitasApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(MedicosApplication.class, args);
+		SpringApplication.run(CitasApplication.class, args);
 	}
 
 }

@@ -1,10 +1,10 @@
-package co.edu.ufps.medicos;
+package co.edu.ufps.citas;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class MedicosApplicationTests {
+class CitasApplicationTests {
 
 	@Test
 	void contextLoads() {
