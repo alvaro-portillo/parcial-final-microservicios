@@ -1,0 +1,61 @@
+package co.edu.ufps.medicos;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
+
+@Entity 
+@Table(name="medicos")
+public class Medico {
+    @Id 
+     @GeneratedValue(strategy = GenerationType.IDENTITY)
+     private Long id;
+
+     @NotBlank 
+     private String nombre;
+
+     @NotBlank 
+     private String especialidad;
+
+     @NotNull 
+     @Min(0)
+     private int cuposDisponibles;
+
+     public Long getId() {
+         return id;
+     }
+
+     public void setId(Long id) {
+         this.id = id;
+     }
+
+     public String getNombre() {
+         return nombre;
+     }
+
+     public void setNombre(String nombre) {
+         this.nombre = nombre;
+     }
+
+     public String getEspecialidad() {
+         return especialidad;
+     }
+
+     public void setEspecialidad(String especialidad) {
+         this.especialidad = especialidad;
+     }
+
+     public int getCuposDisponibles() {
+         return cuposDisponibles;
+     }
+
+     public void setCuposDisponibles(int cuposDisponibles) {
+         this.cuposDisponibles = cuposDisponibles;
+     }
+     
+}
